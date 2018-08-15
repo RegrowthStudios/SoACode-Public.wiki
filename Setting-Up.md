@@ -158,7 +158,7 @@ git pull --recurse-submodules
     ```
 
 
-# Fixing a Pre-Fork Clone (WIP)
+# Fixing a Pre-Fork Clone
 
 So, you've accidentally cloned the repository before forking it, eh? No problem. Just run the following git commands inside of the repository and everything will be as it should be!
 
