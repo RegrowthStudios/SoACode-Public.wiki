@@ -42,7 +42,7 @@ Comments should be provided at the:
 //
 
 /*! \file AssetLoader.h
- * @brief Handles loading assets.
+ * \brief Handles loading assets.
  */
 ```
 
@@ -50,23 +50,25 @@ Comments should be provided at the:
 
 ```c++
 /*! 
- * @brief The base class for UI element kinds.
+ * \brief The base class for UI element kinds.
  */
 ```
 
 #### Function level
 
 ```c++
-/*! 
- * @brief Retrieve this application's window.
+/*!
+ * \brief Obtain a new object.
  *
- * @warning Do not attempt to set the window to a value other than its own.
+ * Objects created using this method should be recycled in
+ * order to preserve memory.
  *
- * @return This game's window reference.
+ * \tparam Args: Types of constructor arguments.
+ * \param args: Argument values for object constructor.
+ * \return A pointer to an object.
  */
-GameWindow& getWindow() {
-    return m_window;
-}
+template<typename... Args>
+CALLEE_DELETE T* create(Args... args);
 ```
 
 #### Block level
@@ -100,7 +102,6 @@ f32v2 m_positionPercentage = f32v2(-1.0f); //!< Position as percentage of parent
 //! Position as percentage of parent dimensions.
 f32v2 m_positionPercentage = f32v2(-1.0f); 
 ```
-
 
 
 
