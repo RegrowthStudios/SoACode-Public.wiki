@@ -1,6 +1,6 @@
 In this section we take a whistle-stop tour of how to use Git effectively to contribute to the SoA project. We both introduce you to the commands to use, and define our standards regarding branching and creating PRs.
 
-We use the following Git model:
+We use the following Git model (don't worry if it looks complex as a newcomer, the information that follows will clarify it a lot, and you'll only need to interact with one small part at a time at first):
 
 <img src="https://camo.githubusercontent.com/7f2539ff6001fe7700853313e7cdb7fd4602e16a/68747470733a2f2f6e7669652e636f6d2f696d672f6769742d6d6f64656c4032782e706e67" alt="Effective Git Model" data-canonical-src="https://nvie.com/img/git-model@2x.png" width="600px">
 
