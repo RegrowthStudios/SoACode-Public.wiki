@@ -1,4 +1,9 @@
-The following are the rules regarding coding style; naming and formatting conventions.
+The following are the rules regarding coding style; naming and formatting conventions, and _equally important_ miscellaneous rules.
+
+### Contents:
+* [Naming](#naming)
+* [Formatting](#formatting)
+* [Miscellaneous](#miscellaneous)
 
 # Naming
 
@@ -207,3 +212,47 @@ volume = (4.0 / 3.0) * M_PI * mrad * mrad * mrad;
 mass = volume * density;
 ```
 
+
+
+
+
+# Miscellaneous
+
+#### Unused Parameters and Variables
+
+If a parameter is required due to matching a required function signature, but is not used **anywhere** in the body of this particular function, then the parameter should be anonymous - just as we wouldn't add a variable that wasn't ever used anywhere to the body of a function.
+```c++
+m_hooks.addAutoHook(vui::InputDispatcher::key.onKeyDown, [&](Sender, const vui::KeyEvent& e) {
+    if (e.keyCode == VKEY_F1) {
+        m_starRenderer.disposeShaders();
+    } else if (e.keyCode == VKEY_UP) {
+        ...
+    }
+});
+```
+Note how here, in the lambda, `Sender` is anonymous.
+
+If, on the other hand, a parameter or variable is used in _some_ compilation paths (e.g. in debug mode but not release, or when compiled by GCC/Clang but not MSVC) but not others, then tag it with `VORB_MAYBE_UNUSED`.
+```c++
+void myFunc(VORB_MAYBE_UNUSED bool a, VORB_MAYBE_UNUSED bool b) {
+    VORB_MAYBE_UNUSED bool c = a && b;
+
+    assert(c); // This is compiled out in release modes (i.e. `NDEBUG` is defined).
+}
+```
+
+Currently we have an issue on both [SoA](https://github.com/RegrowthStudios/SoACode-Public/issues/22) and [Vorb](https://github.com/RegrowthStudios/Vorb/issues/114) concerning this, as code prior to open-sourcing has been tagged with the (deprecated) macro `VORB_UNUSED` - this is another good place for new contributors to start!
+
+#### Order of Initialisation
+
+Whenever using an initialisation list in a constructor, be sure to write the initialisations in the order the corresponding member variables are declared in the class.
+```c++
+class MyClass {
+public:
+    MyClass() : m_a(3), m_b(3.0), m_c(true) {}
+private:
+    i32  m_a;
+    f32  m_b;
+    bool m_c;
+}
+```
