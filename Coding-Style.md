@@ -101,7 +101,13 @@ f32v2 m_positionPercentage = f32v2(-1.0f); //!< Position as percentage of parent
 f32v2 m_positionPercentage = f32v2(-1.0f); 
 ```
 
+
+
+
+
 ## Naming
+
+The following are the rules regarding naming variables, classes, enums etc.
 
 #### Local/Public Variables
 Local/Public variables will be Camel Case. Ex: `myVar`
