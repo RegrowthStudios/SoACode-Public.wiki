@@ -84,6 +84,10 @@ Naming pointers specifically should be avoided.
 Puck* puck; // NOT: Puck* puckPtr;
 ```
 
+In functions, we tag pointers being passed in as parameters and pointers being returned. The tags used are `CALLER_DELETE` which tells us the caller of the function is responsible for deleting the memory, and `CALLEE_DELETE` which tells us the function (or associated object) is responsible for deleting the memory.
+* Returns: the value must ALWAYS be tagged with `CALLER_DELETE` or `CALLEE_DELETE`, unless it is a getter function, in which case `CALLEE_DELETE` is assumed.
+* Parameters: `CALLER_DELETE` delete is assumed. Therefore, the only parameters to tag are those needing `CALLEE_DELETE`.
+
 #### Object Name
 The name of the object is implicit, and should be avoided in a method name.
 ```c++
