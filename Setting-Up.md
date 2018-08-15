@@ -164,7 +164,7 @@ So, you've accidentally cloned the repository before forking it, eh? No problem.
 
 Firstly, if you still haven't, fork the repositories!
 
-Now you have a fork we want to set origin of each of your local repositories (which is the default remote repository to push changes to) to your corresponding forked repositories:
+Now you have a fork we want to set `origin` of each of your local repositories (which is the default remote repository to push changes to) to your corresponding forked repositories:
 ```bash
 # Assuming we're already inside the top-level directory of your SoACode-Public repository.
 git remote set-url origin https://github.com/YOUR_GITHUB_NAME/SoACode-Public.git
@@ -173,5 +173,6 @@ git remote set-url origin https://github.com/YOUR_GITHUB_NAME/Vorb.git
 cd game
 git remote set-url origin https://github.com/YOUR_GITHUB_NAME/SoAGameData.git
 ```
+If you haven't forked, e.g. SoAGameData as you don't intend to contribute to that repository, then you don't need to do run the commands corresponding to that repository.
 
 That's it! It's all fixed. :)
