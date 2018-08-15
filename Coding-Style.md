@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 These following standards are the ideals we want to hold to in terms of naming, commenting and formatting of code. Pull requests are unlikely to be denied for not adhering strictly to this list, however we request contributors make every attempt to hold to it for the sake of consistent readability. Pull requests that deviate significantly are likely to be turned away for revision.
 
@@ -8,7 +8,7 @@ The standards are split into the following sections:
 * [Commenting](#commenting)
 * [Naming](#naming)
 
-## Commenting
+# Commenting
 
 This is a simple one: all code that does something remotely more complex than iterating over an obvious range of things should be commented. Note that comments are both for other contributors looking at the code directly, as well as for automated building of doxygen documentation, as a result all comments should follow the standards set out by the [doxygen website](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html). We currently follow the Qt style of:
 
@@ -105,7 +105,7 @@ f32v2 m_positionPercentage = f32v2(-1.0f);
 
 
 
-## Naming
+# Naming
 
 The following are the rules regarding naming variables, classes, enums etc.
 
