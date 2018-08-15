@@ -158,3 +158,52 @@ and A-Z within blocks (except for the first two includes):
 
 #include "MyProjectFiles.h"
 ```
+
+
+
+
+# Formatting
+
+#### Class Level
+
+Access specifiers are unindented, and we place private member variables at the end of the class. Where possible please stick to vertical alignment of blocks of code.
+
+```c++
+class MyClass {
+public:
+    MyClass();
+
+    void publicAPIMethod();
+
+    HandleType publicHandle;
+protected:
+    void protectedMethod();
+private:
+    void privateMethod();
+
+    f32   m_privateVar1;
+    ui16* m_privateVar2;
+};
+```
+
+#### Assignment Level
+
+There's no need to be all compact, give code space to breathe so in the general case with multiple parentheses or other complexities code will be easier to read:
+```c++
+int count = 0;
+```
+
+#### Maths Level
+
+Maths is hard to read, compilers can optimise it. Please, please break it down into edible chunks and comment!
+```c++
+rotationTheta = 0;
+glm::vec3 eulerAngles(0, rotationTheta, axialZTilt);
+rotateQuaternion = glm::quat(eulerAngles);
+rotationMatrix   = glm::toMat4(rotateQuaternion);
+
+double mrad = (double)radius / 2.0;
+volume = (4.0 / 3.0) * M_PI * mrad * mrad * mrad;
+mass = volume * density;
+```
+
