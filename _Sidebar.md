@@ -1,3 +1,7 @@
 * [Coding Standards](https://github.com/RegrowthStudios/SoACode-Public/wiki/Coding-Standards)
     * [Coding Style](https://github.com/RegrowthStudios/SoACode-Public/wiki/Coding-Style)
     * [Documenting](https://github.com/RegrowthStudios/SoACode-Public/wiki/Documenting)
+* [Setting Up](https://github.com/RegrowthStudios/SoACode-Public/wiki/Setting-Up)
+* [Contributing](https://github.com/RegrowthStudios/SoACode-Public/wiki/Contributing)
+    * [Using Git](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively)
+    * [Starting](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
