@@ -32,7 +32,7 @@ then you may checkout that branch (so that your following changes will be commit
 git checkout CATEGORY/{ISSUE-ID_}NAME
 ```
 
-Alternatively, you can do this in one line using:
+Alternatively, you can do both in one line using:
 ```
 git checkout -b CATEGORY/{ISSUE-ID_}NAME
 ```
