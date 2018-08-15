@@ -88,7 +88,7 @@ Variables representing GUI components should be suffixed by the component type n
 Ex: `scoreboardText`, `mainWindow`, `fileMenu`
 
 #### Iterator variables
-Iterator variables should be called `i`, `j`, `k ect. or `y`, `z`, `x`, depending on how they are used
+Iterator variables should be called `i`, `j`, `k` ect. or `y`, `z`, `x`, depending on how they are used
 ```c++
 //iterating through an array
 for (int i = 0; i < numGoals); i++) {
