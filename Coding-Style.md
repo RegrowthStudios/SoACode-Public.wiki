@@ -11,7 +11,7 @@ The standards are split into the following sections:
 # Commenting
 
 This is a simple one: all code that does something remotely more complex than iterating over an obvious range of things should be commented. Note that comments are both for other contributors looking at the code directly, as well as for automated building of doxygen documentation, as a result all comments should follow the standards set out by the [doxygen website](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html). We currently follow the Qt style of:
-
+    
 ```c++
 //! Line comment.
 /*!
@@ -25,7 +25,13 @@ This is a simple one: all code that does something remotely more complex than it
 
 While ideally all functions and variables get a comment for description, sometimes they are very obvious in functionality and thus this is not necessary. An example of this is in the UI folder of Vorb, where each UI element has a few dozen getter and setter functions for various stylistic and behavioural properties, such functions have obvious behaviour and needn't be commented.
 
-Comments that are written should be as concise as possible and precisely explain the behaviour, intended usage, and considerations taken or that may need to be taken in the future for the thing being commented.
+Comments that are written should be as concise as possible and precisely explain the behaviour, intended usage, and considerations taken or that may need to be taken in the future for the thing being commented. To improve understanding, and to improve doxygen documentation utilise the following in your comments:
+* `\brief` to provide a one-sentence description of the behaviour of a piece of code.
+* `\pre` to say what the method's preconditions are.  
+* `\warning` to warn users about thread-safety or hidden side-effects.
+* `\tparam` to provide the list of template parameters a thing has.
+* `\param` to provide the list of parameters a function takes.
+* `\returns` to say what the function returns.
 
 Comments should be provided at the:
 
@@ -102,6 +108,21 @@ f32v2 m_positionPercentage = f32v2(-1.0f); //!< Position as percentage of parent
 //! Position as percentage of parent dimensions.
 f32v2 m_positionPercentage = f32v2(-1.0f); 
 ```
+
+### Visual Assist Macro
+If you are working in Visual Studio, and have the Visual Assist extension (we strongly suggest you take a look at it if you don't!) then you can use the following as a macro for generating function-level comments:
+(remember trailing newline):
+```c++
+/*!
+ * \brief $end$
+ *
+ *
+ *
+ * \param $MethodArgName$: 
+ * \return 
+ */
+```
+
 
 
 
