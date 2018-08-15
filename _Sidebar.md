@@ -4,4 +4,4 @@
 * [Setting Up](https://github.com/RegrowthStudios/SoACode-Public/wiki/Setting-Up)
 * [Contributing](https://github.com/RegrowthStudios/SoACode-Public/wiki/Contributing)
     * [Using Git](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively)
-    * [Starting](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
+    * [First Contribution](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
