@@ -16,7 +16,7 @@ Class names will be Pascal Case. Ex: `MyClass`
 Constants are all caps, separated by underscores. Ex: `MY_CONSTANT`
 
 #### Enums
-Enum names are Pascal case, and values are written like constants. We use enum classes instead of just enums.
+Enum names are Pascal case, and values are written like constants. We prefer enum classes instead of just enums where possible.
 
 ```c++
 //For small enums
@@ -31,6 +31,16 @@ enum MyEnum {
 
 //Then to call an enum, you use
 MyEnum::ENUM_1;
+```
+
+In either case, naming of enum values may include a common prefix:
+
+```c++
+enum Jersey {
+  JERSEY_HOME,
+  JERSEY_AWAY,
+  JERSEY_ALTERNATE
+};
 ```
 
 #### Switch Blocks
@@ -123,6 +133,8 @@ Puck* puck; // NOT: Puck* puckPtr;
 bool isRetired; // NOT: isNotRetired or isNotPlaying
 ```
 
+#### Macros should be written as constants - all caps and underscores between words.
+
 #### Includes
 In header files, use minimal includes and forward declaration if possible.
 In source files, includes should be laid out in the following block order, 
@@ -139,15 +151,4 @@ and A-Z within blocks (except for the first two includes):
 
 #include "MyProjectFiles.h"
 ```
-
-#### enum constants can be prefixed by a common type name.
-```c++
-enum Jersey {
-  JERSEY_HOME,
-  JERSEY_AWAY,
-  JERSEY_ALTERNATE
-};
-```
-
-#### macros should be all caps separated by _
 
