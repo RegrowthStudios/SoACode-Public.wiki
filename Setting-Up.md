@@ -200,6 +200,6 @@ git remote set-url origin https://github.com/YOUR_GITHUB_NAME/Vorb.git
 cd game
 git remote set-url origin https://github.com/YOUR_GITHUB_NAME/SoAGameData.git
 ```
-If you haven't forked, e.g. SoAGameData as you don't intend to contribute to that repository, then you don't need to run the commands corresponding to that repository.
+If you haven't forked, either Vorb or SoAGameData as you don't intend to contribute to that repository, then you don't need to run the commands corresponding to that repository.
 
 That's it! It's all fixed. :)
