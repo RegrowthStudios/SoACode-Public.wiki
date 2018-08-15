@@ -1,5 +1,15 @@
 In this section we give the instructions (as found in README.md) for setting up, including prerequisite software, and building the codebase. Once you are done here, you should check out the page on [how to use git effectively](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively) to contribute high-quality pull requests.
 
+**IMPORTANT**:
+Before following any of the instructions linked below for the platforms we support,
+please do take a second to fork the repository! If you are new to GitHub, you can 
+do so by clicking the "fork" button on the top right of this page.
+
+Once you have done that, follow one of these links to your OS of choice:
+* [Windows](#windows)
+* [Mac](#mac)
+* [Linux](#linux)
+
 # Setting Up
 
 ### Windows
