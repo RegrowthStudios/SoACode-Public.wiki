@@ -6,3 +6,9 @@
 * [Contributing](https://github.com/RegrowthStudios/SoACode-Public/wiki/Contributing)
     * [Using Git](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively)
     * [First Contributions](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
+* References
+    * [Visual Studio Shortcuts](https://github.com/RegrowthStudios/SoACode-Public/wiki/Visual-Studio-Shortcuts)
+    * [Learning Resources](https://github.com/RegrowthStudios/SoACode-Public/wiki/Resources)
+    * [Supported Compilers](https://github.com/RegrowthStudios/SoACode-Public/wiki/Supported-Compilers)
+* Technical
+    * [Region File Spec](https://github.com/RegrowthStudios/SoACode-Public/wiki/Region-File-Specification-(.soar))
