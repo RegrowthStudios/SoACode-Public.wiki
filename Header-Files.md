@@ -1,3 +1,5 @@
+# File Structure
+
 We require that header files follow a specific convention, which is specified by the Visual Assist macro-compatible format below:
 
 ```c++
@@ -42,4 +44,17 @@ If possible, provide an example usage of the file and place the a comment block 
  * EXAMPLE_SUMMARY
  * \include EXAMPLE_FILE
  */
+```
+
+# Namespacing
+
+In Vorb all declarations are placed in a namespace, ideally one per file. Namespaces are given an alias where possible:
+
+```c++
+namespace vorb {
+    namespace graphics {
+        // Some graphics code declarations here.
+    }
+}
+namespace vg = vorb::graphics;
 ```
