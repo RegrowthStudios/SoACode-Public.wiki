@@ -6,7 +6,7 @@ We use the following Git model (don't worry if it looks complex, the information
 
 This will be useful to reference throughout reading this document and even in the future to keep in mind best practices of using Git!
 
-## Branches
+# Branches
 
 ### Branching Standards
 
@@ -91,7 +91,7 @@ git pull        # For just your current branch
 git pull --all  # For all branches
 ```
 
-## Pulling From Regrowth Studios Repositories
+# Pulling From Regrowth Studios Repositories
 To get the most recent changes from the develop branch of the Regrowth Studios repository, run the command:
 ```
 git pull regrowth develop   # If you called the Regrowth Studios repository remote URL something else, use that instead of "regrowth".
@@ -103,7 +103,7 @@ Likewise you can do this for any branch on the Regrowth Studios repository, or a
 git remote add REMOTE_NAME https://github.com/USERNAME/SoACode-Public.git  # Or Vorb.git, or SoAGameData.git
 ```
 
-## Preparing a Commit
+# Preparing a Commit
 A commit is a group of changes in any number of files which can be described by the same message. For example, a commit might be you having gone through three different files and fixed some documentation of functions. To make your first commit, you need to first _stage_ files for the commit.
 
 ### Git Status
@@ -142,7 +142,7 @@ git commit -am "YOUR COMMIT MESSAGE"
 ```
 which automatically stages every file that has been added/deleted/modified since your last commit.
 
-## Handling Commits
+# Handling Commits
 
 ### Pushing Commits
 NOTE: before pushing be careful to know that you won't immediately want to undo the changes you've made - it's easier to do that locally before any push is made. 
@@ -188,5 +188,5 @@ git log
 ```
 which lets you navigate through a list of recent commits you have locally, with their IDs listed. (Hit 'q' to escape this list!)
 
-#### Pull Requests
+# Pull Requests
 See the [Pull Requests](https://github.com/RegrowthStudios/SoACode-Public/wiki/Pull-Requests) page for details on how to make your first pull request!
