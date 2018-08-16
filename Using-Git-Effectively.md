@@ -6,6 +6,14 @@ We use the following Git model (don't worry if it looks complex, the information
 
 This will be useful to reference throughout reading this document and even in the future to keep in mind best practices of using Git!
 
+Contents:
+* [Branches](#branches)
+* [Fetching Updates](#fetching-updates)
+* [Pulling from Remote Repositories](#pulling-from-remote-repositories)
+* [Preparing a Commit](#preparing-a-commit)
+* [Handling Commits](#handling-commits)
+* [Pull Requests](#pull-requests)
+
 # Branches
 
 ### Branching Standards
@@ -79,7 +87,7 @@ This approach may be less useful if the branch was deleted a long while back.
 
 The changes of the last commit on the branch will be unstaged so you will have to commit them again.
 
-## Fetching Updates
+# Fetching Updates
 To get updates without applying those changes, you can use the command:
 ```
 git fetch        # For just your current branch
@@ -91,7 +99,7 @@ git pull        # For just your current branch
 git pull --all  # For all branches
 ```
 
-# Pulling From Regrowth Studios Repositories
+# Pulling From Remote Repositories
 To get the most recent changes from the develop branch of the Regrowth Studios repository, run the command:
 ```
 git pull regrowth develop   # If you called the Regrowth Studios repository remote URL something else, use that instead of "regrowth".
