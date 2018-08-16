@@ -7,6 +7,8 @@ Due to the nature of the codebase prior to becoming open-source, some of the cod
 The standards are split into the following sections:
 * [Coding Style](https://github.com/RegrowthStudios/SoACode-Public/wiki/Coding-Style)
 * [Documenting](https://github.com/RegrowthStudios/SoACode-Public/wiki/Documenting)
+* [Header Files](https://github.com/RegrowthStudios/SoACode-Public/wiki/Header-Files)
+* [Source Files](https://github.com/RegrowthStudios/SoACode-Public/wiki/Source-Files)
 * [Building](https://github.com/RegrowthStudios/SoACode-Public/wiki/Building)
 
 Please read each section, before beginning to write any significant amount of code for the Seed of Andromeda project!
