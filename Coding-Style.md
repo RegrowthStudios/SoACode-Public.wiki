@@ -113,6 +113,13 @@ video.initializeOnScreenScore();
 Variables representing GUI components should be suffixed by the component type name.
 Ex: `scoreboardText`, `mainWindow`, `fileMenu`
 
+#### Variables with Unit Space
+Variables that represent a unit space, such as seconds, or meters, should be tagged with the `UNIT_SPACE(_)` macro. For example:
+```c++
+UNIT_SPACE(SECONDS) f64 total; 
+```
+This macro is solely for the benefit of future contributors, as it evaluates to nothing.
+
 #### Iterator Variables
 Iterator variables should be called `i`, `j`, `k` ect. or `y`, `z`, `x`, depending on how they are used
 ```c++
