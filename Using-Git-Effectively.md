@@ -153,5 +153,36 @@ git log
 ```
 which lets you navigate through a list of recent commits, with their IDs listed. (Hit 'q' to escape this list!)
 
+#### Deleting Branches
+Once you've successfully made a pull request, and that request has been accepted, you can delete your branch, to do that you have to delete it locally and remotely separately:
+```
+git checkout develop  # Make sure you're not on the branch you're about to delete.
+git push -d origin BRANCH_NAME  # Deletes the remote branch.
+git branch -d BRANCH_NAME  # Deletes the local branch.
+```
+
+#### Undeleting Branches
+What if you ever delete a branch you didn't want to? Ideally you don't do this, but there is a not-so-simple way to get deleted branches back:
+```
+git fsck --lost-found
+ls .git/lost-found/commit/ | xargs git log > commitlog.txt
+# commitlog.txt is right in the directory you have ran these commands from (which should be
+# the top directory of your local repository.
+# Look through commitlog.txt to find the last commit of the branch you want to undelete and
+# get its commit ID.
+git checkout -b BRANCH_NAME COMMIT_ID
+```
+BRANCH_NAME can be whatever you want to call the branch and COMMIT_ID must be the ID of the last commit of the branch you want to undelete.
+
+An alternative method is to use `git reflog`:
+```
+git reflog
+# Find the last commit of the branch you want to undelete and note its ID on the left-side of its line.
+git checkout -b BRANCH_NAME COMMIT_ID
+```
+This approach may be less useful if the branch was deleted a long while back.
+
+The changes of the last commit on the branch will be unstaged so you will have to commit them again.
+
 #### Pull Requests
 See the [Pull Requests](https://github.com/RegrowthStudios/SoACode-Public/wiki/Pull-Requests) page for details on how to make your first pull request!
