@@ -48,6 +48,37 @@ git branch -l
 ```
 You can then use `git checkout` to change over to any of those listed branches.
 
+### Deleting Branches
+If you no longer want a branch, or you've successfully made a pull request and that request has been accepted, you can delete your branch, to do that you have to delete it locally and remotely separately:
+```
+git checkout develop  # Make sure you're not on the branch you're about to delete.
+git push -d origin BRANCH_NAME  # Deletes the remote branch.
+git branch -d BRANCH_NAME  # Deletes the local branch.
+```
+
+### Undeleting Branches
+What if you ever delete a branch you didn't want to? Ideally you don't do this, but there is a not-so-simple way to get deleted branches back:
+```
+git fsck --lost-found
+ls .git/lost-found/commit/ | xargs git log > commitlog.txt
+# commitlog.txt is right in the directory you have ran these commands from (which should be
+# the top directory of your local repository.
+# Look through commitlog.txt to find the last commit of the branch you want to undelete and
+# get its commit ID.
+git checkout -b BRANCH_NAME COMMIT_ID
+```
+BRANCH_NAME can be whatever you want to call the branch and COMMIT_ID must be the ID of the last commit of the branch you want to undelete. Commit IDs typically look like `c683e4b53378ce1e08613916af125a2b735d2f37`, though sometimes they are shortened to just 8 or so digits: `c683e4b5`.
+
+An alternative method is to use `git reflog`:
+```
+git reflog
+# Find the last commit of the branch you want to undelete and note its ID on the left-side of its line.
+git checkout -b BRANCH_NAME COMMIT_ID
+```
+This approach may be less useful if the branch was deleted a long while back.
+
+The changes of the last commit on the branch will be unstaged so you will have to commit them again.
+
 ## Fetching Updates
 To get updates without applying those changes, you can use the command:
 ```
@@ -75,14 +106,14 @@ git remote add REMOTE_NAME https://github.com/USERNAME/SoACode-Public.git  # Or 
 ## Preparing a Commit
 A commit is a group of changes in any number of files which can be described by the same message. For example, a commit might be you having gone through three different files and fixed some documentation of functions. To make your first commit, you need to first _stage_ files for the commit.
 
-#### Git Status
+### Git Status
 Before you do that, let's see what files you have changed. To do this, we use:
 ```
 git status
 ```
 This will print a few lines, with a list in green of staged files (likely none if you are reading this) and a list in red of modified, deleted, or newly added files that are unstaged.
 
-#### Adding Files
+### Adding Files
 We want to now stage a bunch of those files in the red list. For each file you want in your first commit, use:
 ```
 git add PATH/TO/FILENAME
@@ -93,14 +124,14 @@ git add -p PATH/TO/FILENAME
 ```
 Which let's you step through 'hunks' of the file and stage or ignore each in turn, once you're done you'll have the parts you staged ready to commit and the other changes left unstaged for a later commit. Extra documentation on this can be found [here](https://stackoverflow.com/questions/1085162/commit-only-part-of-a-file-in-git).
 
-#### Removing files
+### Removing files
 But wait! What if you've added a file you didn't mean to? No worries, you can just as easily unstage a file:
 ```
 git reset HEAD PATH/TO/FILENAME
 ```
 Note that here HEAD is precisely what you should be writing - it shouldn't be substituted for something else.
 
-#### Committing
+### Committing
 Awesome, you're read to make your first commit! To do so, we write:
 ```
 git commit -m "YOUR COMMIT MESSAGE"
@@ -111,7 +142,9 @@ git commit -am "YOUR COMMIT MESSAGE"
 ```
 which automatically stages every file that has been added/deleted/modified since your last commit.
 
-#### Pushing Commits
+## Handling Commits
+
+### Pushing Commits
 NOTE: before pushing be careful to know that you won't immediately want to undo the changes you've made - it's easier to do that locally before any push is made. 
 
 To push your commits to your remote repository on GitHub, you can use:
@@ -124,7 +157,7 @@ git push --set-upstream origin BRANCH_NAME
 ```
 where BRANCH_NAME should ideally be the same as your local branch name.
 
-#### Resetting Commits
+### Resetting Commits
 Oh no, did you not want that commit? No trouble, git makes it easy to reset local commits too! Just run:
 ```
 git reset HEAD~1   # If you want to reset more than one commit, change 1 to the number of most recent commits you wish to reset.
@@ -139,50 +172,21 @@ git push origin BRANCH_NAME --force
 ```
 to force the branch "BRANCH_NAME" to look the same as your local commit history (which basically means you end up having reset the commit locally and remotely).
 
-#### Reverting Commits
+### Reverting Commits
 If a change you've made is bad, enough that you'd rather just make it disappear, you can use:
 ```
 git revert COMMIT_ID
 ```
 where COMMIT_ID is the ID given to the commit you wish to revert. This will apply a new commit to your current branch that does precisely the opposite set of modifications the commit you are wanting to revert made. You then push this revert patch and done, it's like that bad commit never existed!
 
-#### Commit IDs
-You can find the ID of a commit by looking on GitHub at the Commits page of your repository - the IDs are on the right-side of each commit message, a typical value might be `c683e4b53378ce1e08613916af125a2b735d2f37`. An alternative, and often easier, way to do so is to use:
+### Finding Commit IDs
+You can find the ID of a commit you have pushed by looking on GitHub at the Commits page of your repository - the IDs are on the right-side of each commit message.
+
+An alternative, and often easier, way to do so is to use:
 ```
 git log
 ```
-which lets you navigate through a list of recent commits, with their IDs listed. (Hit 'q' to escape this list!)
-
-#### Deleting Branches
-Once you've successfully made a pull request, and that request has been accepted, you can delete your branch, to do that you have to delete it locally and remotely separately:
-```
-git checkout develop  # Make sure you're not on the branch you're about to delete.
-git push -d origin BRANCH_NAME  # Deletes the remote branch.
-git branch -d BRANCH_NAME  # Deletes the local branch.
-```
-
-#### Undeleting Branches
-What if you ever delete a branch you didn't want to? Ideally you don't do this, but there is a not-so-simple way to get deleted branches back:
-```
-git fsck --lost-found
-ls .git/lost-found/commit/ | xargs git log > commitlog.txt
-# commitlog.txt is right in the directory you have ran these commands from (which should be
-# the top directory of your local repository.
-# Look through commitlog.txt to find the last commit of the branch you want to undelete and
-# get its commit ID.
-git checkout -b BRANCH_NAME COMMIT_ID
-```
-BRANCH_NAME can be whatever you want to call the branch and COMMIT_ID must be the ID of the last commit of the branch you want to undelete.
-
-An alternative method is to use `git reflog`:
-```
-git reflog
-# Find the last commit of the branch you want to undelete and note its ID on the left-side of its line.
-git checkout -b BRANCH_NAME COMMIT_ID
-```
-This approach may be less useful if the branch was deleted a long while back.
-
-The changes of the last commit on the branch will be unstaged so you will have to commit them again.
+which lets you navigate through a list of recent commits you have locally, with their IDs listed. (Hit 'q' to escape this list!)
 
 #### Pull Requests
 See the [Pull Requests](https://github.com/RegrowthStudios/SoACode-Public/wiki/Pull-Requests) page for details on how to make your first pull request!
