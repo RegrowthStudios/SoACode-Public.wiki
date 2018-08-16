@@ -151,22 +151,6 @@ Macros should be written as constants - all caps and underscores between words.
 #define VORB_MAYBE_UNUSED [[maybe_unused]]
 ```
 
-#### Includes
-In header files, use minimal includes and forward declaration if possible.
-In source files, includes should be laid out in the following block order, 
-and A-Z within blocks (except for the first two includes):
-```c++
-#include "stdafx.h"
-#include "HeaderForMyFileIfItExists.h"
-
-#include <systemfiles>
-#include <standardfiles.h>
-
-#include <ThirdParty/dependencies.h>
-#include <ExternalProjectReferences.h>
-
-#include "MyProjectFiles.h"
-```
 
 
 
