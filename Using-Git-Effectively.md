@@ -4,6 +4,8 @@ We use the following Git model (don't worry if it looks complex, the information
 
 <img src="https://camo.githubusercontent.com/7f2539ff6001fe7700853313e7cdb7fd4602e16a/68747470733a2f2f6e7669652e636f6d2f696d672f6769742d6d6f64656c4032782e706e67" alt="Effective Git Model" data-canonical-src="https://nvie.com/img/git-model@2x.png" width="600px">
 
+_TODO: Find the appropriate credits to give for this image._
+
 This will be useful to reference throughout reading this document and even in the future to keep in mind best practices of using Git!
 
 Contents:
