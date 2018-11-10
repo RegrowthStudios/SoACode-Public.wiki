@@ -13,10 +13,10 @@ Next fill out the Project settings, at the moment you will only need to fill out
 
 ## Settings/General
 1. Give the project a name "SoA" works. 
-2. Set the "Executable Path:" - this will be the path to exe built by the compiler. It will be in the repo folder under the directory "build/Soa/Debug/soa.exe" if you used the build.bat/sh files, otherwise it will be under the directory you gave to cmake under "Soa/Debug/soa.exe". 
+2. Set the "Executable Path:" - this will be the path to the exe built by the compiler. It will be in the repo folder under the directory "build/Soa/Debug/soa.exe" if you used the build.bat/sh files, otherwise it will be under the directory you gave to cmake under "Soa/Debug/soa.exe". 
 3. Set the "Working Directory" to the game Submodule folder, this should be at the repo root directory.
 4. Set "Command Line Arguments", this will just be "-a"
-5. Set the "Source Files Directories:", choose the "..." but and add the "SoA" folder and the "Vorb/src" at the root of the repo directory.
+5. Set the "Source Files Directories:", choose the "..." button and add the "SoA" folder and the "Vorb/src" at the root of the repo directory.
 
 ![source](https://github.com/caseymcc/SoACode-Public/raw/codexl/docs/codexl/source.png)
 
