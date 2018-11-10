@@ -13,7 +13,7 @@ Next fill out the Project settings, at the moment you will only need to fill out
 
 ## Settings/General
 1. Give the project a name "SoA" works. 
-2. Set the "Executable Path:" - this will be the path to the exe built by the compiler. It will be in the repo folder under the directory "build/Soa/Debug/soa.exe" if you used the build.bat/sh files, otherwise it will be under the directory you gave to cmake under "Soa/Debug/soa.exe". 
+2. Set the "Executable Path:" - this will be the path to the exe built by the compiler. It will be in the repo folder under the directory "build/Soa/Debug/soa.exe" (or "build/Soa/Release/soa.exe" if you are running the release version) if you used the build.bat/sh files, otherwise it will be under the directory you gave to cmake under "Soa/Debug/soa.exe". 
 3. Set the "Working Directory" to the game Submodule folder, this should be at the repo root directory.
 4. Set "Command Line Arguments", this will just be "-a"
 5. Set the "Source Files Directories:", choose the "..." button and add the "SoA" folder and the "Vorb/src" at the root of the repo directory.
@@ -26,7 +26,7 @@ Once you have completed the settings choose the "OK" button and your project sho
 # Debugging
 At the same [github](https://github.com/GPUOpen-Tools/CodeXL/releases) link there is also a CodeXL_Quick_Start_Guide.pdf which will get you started, but here is a little information as well.
 
-You can start the debugger withe green triangle in the toolbar.
+You can start the debugger with the green triangle in the toolbar.
 ![start debugging](https://github.com/caseymcc/SoACode-Public/raw/codexl/docs/codexl/start_debugging.png)
 
 You can set some break points that can help debug crash issues you may have from OpenGL errors by using the "Break on OpenGL Error" and "Break on Detected Error" under the menu "Debug/BreakPoints"
