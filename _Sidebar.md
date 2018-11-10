@@ -9,6 +9,8 @@
     * [Using Git](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively)
     * [First Contributions](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
     * [Pull Requests](https://github.com/RegrowthStudios/SoACode-Public/wiki/Pull-Requests)
+* Debugging
+    * [CodeXL](https://github.com/RegrowthStudios/SoACode-Public/wiki/CodeXL)
 * References
     * [Visual Studio Shortcuts](https://github.com/RegrowthStudios/SoACode-Public/wiki/Visual-Studio-Shortcuts)
     * [Learning Resources](https://github.com/RegrowthStudios/SoACode-Public/wiki/Learning-Resources)
