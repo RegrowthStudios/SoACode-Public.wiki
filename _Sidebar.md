@@ -7,6 +7,8 @@
 * [Setting Up](https://github.com/RegrowthStudios/SoACode-Public/wiki/Setting-Up)
 * [Contributing](https://github.com/RegrowthStudios/SoACode-Public/wiki/Contributing)
     * [Using Git](https://github.com/RegrowthStudios/SoACode-Public/wiki/Using-Git-Effectively)
+        * [Using TortoiseGit]
+             * [Switch Branch](https://github.com/RegrowthStudios/SoACode-Public/wiki/Switch-to-branch)
     * [First Contributions](https://github.com/RegrowthStudios/SoACode-Public/wiki/Starting-To-Contribute)
     * [Pull Requests](https://github.com/RegrowthStudios/SoACode-Public/wiki/Pull-Requests)
 * Debugging
