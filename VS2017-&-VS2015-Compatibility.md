@@ -8,11 +8,11 @@ To use Visual Studio 2017 for development you must first insure that the vs2015 
 Before running build.bat and generating your project files, you must edit build.bat:
 Change line 118 in build.bat from:
 
-`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% " ../"`
+`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS%" ../"`
 
 to
 
-`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% -T v140 " ../"`
+`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% -T v140" ../"`
 ***
 
 **Visual Studio 2015**
@@ -22,8 +22,8 @@ By default Visual Studio 2015 is supported, however if you have both vs2015 and 
 Before running build.bat and generating your project files, you must edit build.bat:
 Change line 118 in build.bat from:
 
-`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% " ../"`
+`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS%" ../"`
 
 to
 
-`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% -G "Visual Studio 14 2015 " ../"`
+`SET "CMAKE_COMMAND=cmake %CMAKE_PARAMS% -G "Visual Studio 14 2015" ../"`
