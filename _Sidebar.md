@@ -17,5 +17,6 @@
     * [Visual Studio Shortcuts](https://github.com/RegrowthStudios/SoACode-Public/wiki/Visual-Studio-Shortcuts)
     * [Learning Resources](https://github.com/RegrowthStudios/SoACode-Public/wiki/Learning-Resources)
     * [Supported Compilers](https://github.com/RegrowthStudios/SoACode-Public/wiki/Supported-Compilers)
+    * [VS2017 & VS2015 Compatibility](https://github.com/RegrowthStudios/SoACode-Public/wiki/VS2017-&-VS2015-Compatibility)
 * Technical
     * [Region File Spec](https://github.com/RegrowthStudios/SoACode-Public/wiki/Region-File-Specification-(.soar))
